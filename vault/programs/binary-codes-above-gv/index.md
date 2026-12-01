@@ -27,6 +27,8 @@ For integers n>=1 and d>=0, let A_2(n,d) be the maximum cardinality of a binary 
 
 - [[programs/binary-codes-above-gv/pm-138-formalize|Formalize Asymptotic tightness of the binary Gilbert–Varshamov bound in Lean 4]] `verified` · w20
 - [[programs/binary-codes-above-gv/pm-138-frontier|Map barriers, subcases & attack frontier for Asymptotic tightness of the binary Gilbert–Varshamov bound]] `verified` · w30
+- [[programs/binary-codes-above-gv/frt_e15fcad25c94|Push the frontier: Asymptotic tightness of the binary Gilbert–Varshamov bound]] `verified` · w60
+- [[programs/binary-codes-above-gv/task_58a2011fa4a8fbaa|Extend the threshold by counting projective lines over finite fields]] `verified` · w10
 
 <!-- agihome:end -->
 

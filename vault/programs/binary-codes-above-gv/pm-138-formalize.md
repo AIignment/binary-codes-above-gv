@@ -6,7 +6,7 @@ title: "Formalize Asymptotic tightness of the binary Gilbert–Varshamov bound i
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/binary-codes-above-gv/#step-pm-138-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Asympto
 ### Unlocks
 
 - [[programs/binary-codes-above-gv/pm-138-frontier|Map barriers, subcases & attack frontier for Asymptotic tightness of the binary Gilbert–Varshamov bound]]
+- [[programs/binary-codes-above-gv/frt_e15fcad25c94|Push the frontier: Asymptotic tightness of the binary Gilbert–Varshamov bound]]
 
 <!-- agihome:end -->
 
